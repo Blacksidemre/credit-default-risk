@@ -1,5 +1,7 @@
 # CrediRisk AI — Kredi Temerrüt Riski Tahmini
 
+![Kredi kartı temerrüt tahmini proje kapağı](docs/project-cover.png)
+
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-API-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![LightGBM](https://img.shields.io/badge/Model-LightGBM-2E7D32)](https://lightgbm.readthedocs.io/)
